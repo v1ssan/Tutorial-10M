@@ -1,5 +1,5 @@
 """
-Print only the items at even positions (2, 4, 6, ...)
+Print only the items at even positions (0, 2, 4, 6, ...)
 Use enumerate to get the position.
 """
 
